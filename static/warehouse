@@ -1,0 +1,61 @@
+[
+  false,
+  {
+    "generatedAt": "2025-12-14T22:30:00Z",
+    "warehouses": [
+      {
+        "warehouseId": "001-SANTA-CLARA",
+        "name": "Santa Clara",
+        "city": "Santa Clara",
+        "timeZone": "America/Los_Angeles",
+        "distanceMiles": "8.4",
+        "gasPrices": {
+          "regular": "4.15",
+          "premium": "4.45",
+          "diesel": "N/A"
+        }
+      },
+      {
+        "warehouseId": "388-NAPERVILLE",
+        "name": "Naperville",
+        "city": "Naperville ",
+        "timeZone": "America/Chicago",
+        "distanceMiles": "1847.0",
+        "gasPrices": {
+          "regular": "3.72",
+          "premium": "4.02",
+          "diesel": "N/A"
+        }
+      },
+      {
+        "warehouseId": "112-BROOKLYN",
+        "name": "Brooklyn",
+        "city": "Brooklyn",
+        "timeZone": "America/New_York",
+        "distanceMiles": "2906.3",
+        "gasPrices": {
+          "regular": "4.29",
+          "premium": "4.59",
+          "diesel": "N/A"
+        }
+      },
+      {
+        "warehouseId": "655-PHOENIX",
+        "name": "Phoenix North",
+        "city": "Phoenix",
+        "timeZone": "America/Phoenix",
+        "distanceMiles": "651.2",
+        "gasPrices": {
+          "regular": "3.65",
+          "premium": "3.95",
+          "diesel": "3.80"
+        }
+      }
+    ],
+    "metadata": {
+      "serverInstance": "aws-us-west-2-cluster-b",
+      "latency": "42ms",
+      "api_version": "v2.0-deprecated"
+    }
+  }
+]
